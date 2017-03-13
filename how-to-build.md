@@ -8,7 +8,7 @@ This function first reads keys from a given input stream and builds a dawg.
 Then, this function builds a dictionary from that dawg.
 Finally, this function writes that dictionary into a given output stream.
 
-```
+```cpp
 #include <iostream>
 #include <string>
 
