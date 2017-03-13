@@ -25,7 +25,7 @@ The following table shows the main classes of the library **dawgdic**.
 | ------ | ------ |
 | **Namespace** | dawgdic |
 
-```
+```cpp
 // Returns the number of allocated units.
 SizeType size() const;
 ```
@@ -33,14 +33,14 @@ SizeType size() const;
 In fact, each unit is associated with each transition of a dawg,
 and the number of allocated units is almost same as the number of transitions.
 
-```
+```cpp
 // Returns the number of transitions.
 SizeType num_of_transitions() const;
 // Returns the number of states.
 SizeType num_of_states() const;
 ```
 
-```
+```cpp
 // Returns the number of transitions merged in dawg construction.
 SizeType num_of_merged_transitions() const;
 // Returns the number of states merged in dawg construction.
@@ -55,7 +55,7 @@ SizeType num_of_merged_states() const;
 | ------ | ------ |
 | **Namespace** | dawgdic |
 
-```
+```cpp
 // Work same as the functions of dawgdic::Dawg.
 SizeType size() const;
 SizeType num_of_transitions() const;
@@ -64,7 +64,7 @@ SizeType num_of_merged_transitions() const;
 SizeType num_of_merged_states() const;
 ```
 
-```
+```cpp
 // Inserts a key into a dawg.
 bool Insert(const CharType *key, ValueType value = 0);
 bool Insert(const CharType *key, SizeType length, ValueType value);
@@ -78,7 +78,7 @@ On the other hand, if **length** is unspecified, the function uses
 the number of bytes until a null character instead of **length**.
 A record **value** must be 0 or a positive integer.
 
-```
+```cpp
 // Finishes building a dawg and initializes this object.
 bool Finish(Dawg *dawg);
 ```
@@ -97,7 +97,7 @@ to avoid unexpected errors.
 | ------ | ------ |
 | **Namespace** | dawgdic |
 
-```
+```cpp
 // Returns the start address of the core array.
 const DictionaryUnit *units() const;
 ```
@@ -107,7 +107,7 @@ This means that a dictionary is restored from
 the array returned by this function.
 The functions **Map()** are provided for this purpose.
 
-```
+```cpp
 // Returns the number of units in the core array.
 SizeType size() const;
 // Returns the required number of bytes for the core array.
@@ -116,20 +116,20 @@ SizeType total_size() const;
 SizeType file_size() const;
 ```
 
-```
+```cpp
 // Reads a dictionary from an input stream.
 bool Read(std::istream *input);
 // Writes a dictionary into an output stream.
 bool Write(std::ostream *output) const;
 ```
 
-```
+```cpp
 // Check whether a key exists in dictionary or not.
 bool Contains(const CharType *key) const;
 bool Contains(const CharType *key, SizeType length) const;
 ```
 
-```
+```cpp
 // Check whether a key exists in dictionary ot not, and if so,
 // return its associated record.
 ValueType Find(const CharType *key) const;
@@ -141,7 +141,7 @@ bool Find(const CharType *key, SizeType length, ValueType *value) const;
 If a given keys does not exist in dictionary,
 these function return -1 as a record **value**.
 
-```
+```cpp
 // Returns the index of the initial state.
 BaseType root() const;
 // Returns whether a given state corresponds to the end of a key.
@@ -165,7 +165,7 @@ the current state corresponds to the end of a key.
 And if the function **has_value()** returns true,
 the function **value()** returns a record associated with that key.
 
-```
+```cpp
 // Uses arbitrary memory space as the core array.
 void Map(const void *address);
 void Map(const void *address, SizeType size);
@@ -182,7 +182,7 @@ the first 4 bytes of given space are used as the buffer size.
 | ------ | ------ |
 | **Namespace** | dawgdic |
 
-```
+```cpp
 // Builds a dictionary from a dawg.
 static bool Build(const Dawg &dawg, Dictionary *dic, BaseType *num_of_unused_units = NULL);
 ```
@@ -200,7 +200,7 @@ to this argument **num_of_unused_units**.
 | ------ | ------ |
 | **Namespace** | dawgdic |
 
-```
+```cpp
 // Reads a completion dictionary from an input stream.
 bool Read(std::istream *input);
 // Writes a dictionry into an output stream.
@@ -215,7 +215,7 @@ bool Write(std::ostream *output) const;
 | ------ | ------ |
 | **Namespace** | dawgdic |
 
-```
+```cpp
 // Builds a completion dictionary from a dawg and a dictionary.
 static bool Build(const Dawg &dawg, const Dictionary &dic, Guide *guide);
 ```
@@ -231,28 +231,28 @@ a pair of **dawg** and **dic**, and then updates **guide**.
 | ------ | ------ |
 | **Namespace** | dawgdic |
 
-```
+```cpp
 // Initializes an object.
 Completer();
 // Initializes an object and sets required dictionaries.
 Completer(const Dictionary &dic, const Guide &guide);
 ```
 
-```
+```cpp
 // Sets a base dictionary.
 void set_dic(const Dictionary &dic);
 // Sets a completion dictionary.
 void set_guide(const Guide &guide);
 ```
 
-```
+```cpp
 // Gets a reference to base dictionary.
 const Dictionary &dic() const;
 // Gets a reference to completion dictionary.
 const Guide &guide() const;
 ```
 
-```
+```cpp
 // Prepares for key completion.
 void Start(BaseType index, const char *prefix = "");
 void Start(BaseType index, const char *prefix, SizeType length);
@@ -265,7 +265,7 @@ and it is just attached to completed keys as the shared prefix.
 By passing the sequence of character from the root to the start position,
 The following function **Next()** builds perfect keys.
 
-```
+```cpp
 // Completes the next key.
 bool Next();
 // Returns the completed key as a zero terminated string.
