@@ -5,6 +5,7 @@
 The following table shows the main classes of the library **dawgdic**.
 
 | **Header** | **Namespace** | **Class** |
+| ------ | ------ | ------ |
 | dawgdic/dawg.h | dawgdic | Dawg |
 | dawgdic/dawg-builder.h | dawgdic | !DawgBuilder |
 | dawgdic/dictionary.h | dawgdic | Dictionary |
@@ -21,6 +22,7 @@ The following table shows the main classes of the library **dawgdic**.
 ## Dawg 
 
 | **Header** | dawgdic/dawg.h |
+| ------ | ------ |
 | **Namespace** | dawgdic |
 
 ```
@@ -50,6 +52,7 @@ SizeType num_of_merged_states() const;
 ## !DawgBuilder 
 
 | **Header** | dawgdic/dawg-builder.h |
+| ------ | ------ |
 | **Namespace** | dawgdic |
 
 ```
@@ -91,6 +94,7 @@ to avoid unexpected errors.
 ## Dictionary 
 
 | **Header** | dawgdic/dictionary.h |
+| ------ | ------ |
 | **Namespace** | dawgdic |
 
 ```
@@ -175,6 +179,7 @@ the first 4 bytes of given space are used as the buffer size.
 ## !DictionaryBuilder 
 
 | **Header** | dawgdic/dictionary-builder.h |
+| ------ | ------ |
 | **Namespace** | dawgdic |
 
 ```
@@ -192,6 +197,7 @@ to this argument **num_of_unused_units**.
 ## Guide 
 
 | **Header** | dawgdic/guide.h |
+| ------ | ------ |
 | **Namespace** | dawgdic |
 
 ```
@@ -206,6 +212,7 @@ bool Write(std::ostream *output) const;
 ## !GuideBuilder 
 
 | **Header** | dawgdic/guide-builder.h |
+| ------ | ------ |
 | **Namespace** | dawgdic |
 
 ```
@@ -221,6 +228,7 @@ a pair of **dawg** and **dic**, and then updates **guide**.
 ## Completer 
 
 | **Header** | dawgdic/completer.h |
+| ------ | ------ |
 | **Namespace** | dawgdic |
 
 ```
@@ -273,6 +281,7 @@ ValueType value() const;
 ## !RankedGuide 
 
 | **Header** | dawgdic/ranked-guide.h |
+| ------ | ------ |
 | **Namespace** | dawgdic |
 
 See **Guide**.
@@ -282,6 +291,7 @@ See **Guide**.
 ## !RankedGuideBuilder 
 
 | **Header** | dawgdic/ranked-guide-builder.h |
+| ------ | ------ |
 | **Namespace** | dawgdic |
 
 See **!GuideBuilder**.
@@ -291,6 +301,7 @@ See **!GuideBuilder**.
 ## !RankedCompleter 
 
 | **Header** | dawgdic/ranked-completer.h |
+| ------ | ------ |
 | **Namespace** | dawgdic |
 
 See **Completer**.
