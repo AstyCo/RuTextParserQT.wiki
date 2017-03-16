@@ -1,6 +1,6 @@
-#How to Build
+# How to Build
 
-##Dictionary Construction
+## Dictionary Construction
 
 The following example gives a function to build a dictionary
 from a sorted lexicon.
